@@ -64,6 +64,116 @@ Evaluate the UpdateIf and RemoveIf functions on the data source.
 
 ## Preview
 
+### Enable improved data table control selection and Value property
+Enable inserting the new data table control. This control provides the new field selection experience aligned with the form control. It also provides a new Value property which allows expressions to provide formatting and calculated values.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Enable Ideas panel
+Displays the Ideas tab on the properties pane. This tab lets you use natural language to automatically generate Power Fx formulas. Initially it will support a limited number of regions and languages, but we are continually improving it to support more.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Keep recently visited screens in memory
+Recently visited screens will be kept in memory to improve navigation performance.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Formula repair
+Allow Power Apps to suggest an applicable fix for your formulas.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Copilot component
+Shows the Copilot component on the Insert panel. When inserted and configured, this component lets users analyze data using a chatbot experience inside the app.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Copilot answer component
+Shows the Copilot answer component on the Insert panel. When inserted and configured, this component lets users receive an AI-powered answer to a predefined data query inside the app.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Edit in Copilot Studio
+Enable makers to connect the copilot component to a custom copilot created using Copilot Studio. When disabled, component uses default out of the box copilot.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Optimize for devices
+This setting enables screens to render with platform-specific controls on Android and iOS devices. This can help with performance and allows people to use Android and iOS gestures.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### App Copilot
+Connect a Copilot in your canvas app, powered by Microsoft Copilot Studio.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Copilot for formulas
+When enabled, the "Create a formula" option appears on the Copilot menu next to the formula bar. Selecting it will let you use AI to generate formulas.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
+### Enhanced component properties
+Fire custom events with behavior properties and create user defined data flow property with property parameters.
+
+- **Tested**: ❌
+- **Test Date**: ❌
+- **Test Runtime**: ❌
+- **Impact on Codebase**: None  
+- **Impact on Runtime**: None
+- **Usable in Production**: ❌
+
 ## Experimental
 
 ## Retired
