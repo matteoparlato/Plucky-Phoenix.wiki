@@ -82,7 +82,7 @@ Here are some bad examples:
 As the following image shows, if you consistently name your controls, your app will be much cleaner in
 the navigation view, and your code will be much cleaner too.
 
-### Data source names................................................................................................................................
+### Data source names
 
 When you add a data source to your application, the name can’t be changed in the PowerApps app. The
 name is inherited from the source connector or data entities that are derived from the connection.
