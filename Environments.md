@@ -10,6 +10,9 @@ Environments
 
 ### Settings
 
+#### Block unmanaged customizations
+For Production environments only
+
 #### Power Apps component framework for canvas apps
 
 ### Users
