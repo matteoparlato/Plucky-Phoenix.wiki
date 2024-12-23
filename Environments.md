@@ -1,5 +1,3 @@
-Environments
-
 [Power Platform admin center](https://admin.powerplatform.microsoft.com/)
 
 ## Environments
@@ -14,6 +12,8 @@ Environments
 For Production environments only
 
 #### Power Apps component framework for canvas apps
+
+#### 
 
 ### Users
 
