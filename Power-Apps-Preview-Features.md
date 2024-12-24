@@ -25,6 +25,7 @@ Give your app the latest controls and themes as they are released. When enabled,
 > Currently not suppoted by Modern Control and Themes:
 > - Dark theme.
 > - SetFocus.
+> - OnSelect not available on all controls, such as TextInput.
 
 ### New Analysis Engine
 Enables new analysis engine, with improved authoring performance.
