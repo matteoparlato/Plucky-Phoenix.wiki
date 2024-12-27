@@ -1,19 +1,18 @@
 This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains standards for naming objects, collections, and variables, and guidelines for developing consistent, performant, and easily maintainable solutions.
 
 1. [Environments](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Environments)
-2. Publishers
-3. Solutions
-4. Object naming convention
-5. Code naming convention
-6. Organizing objects and code
-7. General coding guidelines
-8. Optimizing for performance
-9. App design
-10. Configuration values
-11. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging)
-12. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
-11. ...
+2. [Publishers & Solutions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/2.-Publishers-and-Solutions)
+3. Object naming convention
+4. Code naming convention
+5. Organizing objects and code
+6. General coding guidelines
+7. Optimizing for performance
+8. App design
+9. Configuration values
+10. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging)
+11. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
 
+## Useful links
 
 [📖 Power Platform Developer Blog](https://devblogs.microsoft.com/powerplatform/)
 
