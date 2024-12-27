@@ -12,7 +12,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 10. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging)
 11. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
 
-## Useful links
+# Useful links
 
 [📖 Power Platform Developer Blog](https://devblogs.microsoft.com/powerplatform/)
 
