@@ -51,6 +51,10 @@ This strategy doesn't work correctly when using Business Central standard CDS/Da
 
 From Power Platform admin center > Manage > Environments, press the New button in order to start the environment creation process.
 
+![image](https://github.com/user-attachments/assets/698076eb-40ac-440c-ae99-973b3a8027e1)
+
+Set environment creation parameters as follows:
+
 * Name: the name of the environment (use the naming convention defined before)
 * Make this a Managed Environment: No
 * Group: None
@@ -71,10 +75,6 @@ From Power Platform admin center > Manage > Environments, press the New button i
 * Enable Dynamics 365 apps?: Yes
 * Deploy sample apps and data?: No
 
-![image](https://github.com/user-attachments/assets/b82029e1-2ad9-4501-9e5b-bf771d13b978)
-
-![image](https://github.com/user-attachments/assets/da4739fa-defa-48a1-a1cd-56b7271dfae0)
-
 ### Settings
 
 Some environments settings can be found under Settings > Features
@@ -90,7 +90,7 @@ Features to enable:
 
 It's possible to add users to the environment using the **Add user** button:
 
-![image](https://github.com/user-attachments/assets/27366451-36a1-4775-8a13-aff977aea718)
+![image](https://github.com/user-attachments/assets/b9107d55-c020-4053-86bc-3984dfc30eae)
 
 After specifying a user name or email it's required to add these minimum security roles:
 
