@@ -12,5 +12,4 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 10. Configuration values
 11. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging)
 12. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
-13. [FAQ and known issues](https://github.com/matteoparlato/Plucky-Phoenix/wiki/FAQ-and-known-issues)
 11. ...
