@@ -1,6 +1,6 @@
 This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains standards for naming objects, collections, and variables, and guidelines for developing consistent, performant, and easily maintainable solutions.
 
-1. [Environments](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Environments)
+1. [Environments](https://github.com/matteoparlato/Plucky-Phoenix/wiki/1.-Environments)
 2. [Publishers & Solutions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/2.-Publishers-and-Solutions)
 3. Object naming convention
 4. Code naming convention
