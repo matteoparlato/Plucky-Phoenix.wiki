@@ -4,7 +4,7 @@ A Power Platform environment is a space to store, manage, and share organization
 
 It's possible to manage environments from [Power Platform admin center](https://admin.powerplatform.microsoft.com/)
 
-![image](https://github.com/user-attachments/assets/ba1f9c45-dabe-415c-9b1a-2c9166eab9e1)
+![image](https://github.com/user-attachments/assets/6ed5f304-35f2-4ff2-94c7-36649471c9df)
 
 ### Types
 
@@ -71,9 +71,9 @@ From Power Platform admin center > Manage > Environments, press the New button i
 * Enable Dynamics 365 apps?: Yes
 * Deploy sample apps and data?: No
 
-![image](https://github.com/user-attachments/assets/3a5ce246-f5b3-49f2-a50f-5afefe4e1ec5)
+![image](https://github.com/user-attachments/assets/b82029e1-2ad9-4501-9e5b-bf771d13b978)
 
-![image](https://github.com/user-attachments/assets/c8560fff-6c61-4423-9cec-8a16afabc439)
+![image](https://github.com/user-attachments/assets/da4739fa-defa-48a1-a1cd-56b7271dfae0)
 
 ### Settings
 
@@ -86,15 +86,47 @@ Features to enable:
 * Power Apps component framework for canvas apps
 * Create new canvas apps and cloud flows in Dataverse solutions (ensure environment hygiene)
 
-### Users
+### Users & Security roles
 
-### Teams
+It's possible to add users to the environment using the **Add user** button:
 
-### Security roles
+![image](https://github.com/user-attachments/assets/27366451-36a1-4775-8a13-aff977aea718)
+
+After specifying a user name or email it's required to add these minimum security roles:
+
+* Basic User
+* App Opener
+* Environment Maker
+> [!TIP]
+> Environment Maker shouldn't be used but without it Web Player doesn't display the environment in the environment list. To check.
 
 ## Tenant settings
 
-#### Production environment assignments
+These settings are applied tenant-wide (to all environments).
 
-## Capacity
+![image](https://github.com/user-attachments/assets/14f9d530-8c44-429e-ab4f-7cbc6e2bc4ec)
+
+Features to enable:
+* Production environment assignments
+Set to **Only specific admins**
+* Developer environment assignments
+Set to **Only specific admins**
+* Trial environment assignments
+Set to **Only specific admins**
+* Catalog assignments
+Set to **Only specific admins**
+* Add-on capacity assignments
+Set to **Only specific admins**
+
+## Capacity and Licensing
+
+Capacity and Licensing refers to the resources that can be consumed from users within a Dataverse environment. These settings can be found under the Licensing menu > Capacity add-ons (Legacy).
+
+![image](https://github.com/user-attachments/assets/0135fba0-4bb9-4cbb-8952-a19ffa6d2d70)
+
+From the **Add-ons** it's possible to manage the assignments for each environment:
+
+![image](https://github.com/user-attachments/assets/5de50aaa-db88-4e0f-a157-014f75783e8e)
+
+If a customer has bought **Power Apps per app plan** you'll find app passes to assign to the selected environment. Assign other resources as requested.
 
