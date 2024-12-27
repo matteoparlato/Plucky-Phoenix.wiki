@@ -26,6 +26,7 @@ Give your app the latest controls and themes as they are released. When enabled,
 > - Dark theme.
 > - SetFocus.
 > - OnSelect not available on all controls, such as TextInput.
+> - Slider OnChange behaviour is different from the classic counterpart.
 
 ### New Analysis Engine
 Enables new analysis engine, with improved authoring performance.
