@@ -13,3 +13,8 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 11. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging)
 12. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
 11. ...
+
+[📖 Power Platform Developer Blog](https://devblogs.microsoft.com/powerplatform/)
+[📖 Microsoft Power Apps Blog](https://www.microsoft.com/en-us/power-platform/blog/power-apps/)
+[📖 Released Versions - Power Apps](https://learn.microsoft.com/en-us/power-platform/released-versions/powerapps)
+[📖 Dynamics 365 and Microsoft Power Platform - Release planner](https://releaseplans.microsoft.com/en-us/?app=Power+Apps)
