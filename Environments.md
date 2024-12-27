@@ -52,7 +52,7 @@ From Power Platform admin center > Manage > Environments, press the New button i
 
 ![image](https://github.com/user-attachments/assets/698076eb-40ac-440c-ae99-973b3a8027e1)
 
-##### Creation checklist
+#### Creation checklist
 
 - [ ] Check licences/capacity (pass) to assign to users/Dataverse environments.
 - [ ] Check capacity (storage) availability to create required environments.
