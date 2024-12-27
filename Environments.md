@@ -1,12 +1,16 @@
+# Environments
+
+[📖 Power Platform environments overview](https://learn.microsoft.com/en-us/power-platform/admin/environments-overview)
+
 A Power Platform environment is a space to store, manage, and share organization's business data and logic. It also serves as a container to separate apps that might have different roles, security requirements, or target audiences.
 
-## Environments
-
-It's possible to manage environments from [Power Platform admin center](https://admin.powerplatform.microsoft.com/)
+It's possible to manage environments from [Power Platform admin center](https://admin.powerplatform.microsoft.com/).
 
 ![image](https://github.com/user-attachments/assets/6ed5f304-35f2-4ff2-94c7-36649471c9df)
 
 ### Types
+
+[📖 Power Platform environment types](https://learn.microsoft.com/en-us/power-platform/admin/environments-overview#power-platform-environment-types)
 
 #### Default
 Each tenant has a default environment that's created automatically. All licensed users have the environment maker role. This environment should not be used at all. Use a **Production**, **Sandbox** or **Development** environment types instead.
@@ -40,18 +44,20 @@ Create one environment for each Business Central database, for instance, 1 PROD 
 
 This strategy doesn't work correctly when using Business Central standard CDS/Dataverse/Virtual tables connector since it hardlink a Dataverse environment to a specific company in Business Central. In this case creating per company Dataverse environments is recommended. For this scenario additional capacity (storage) might be required.
 
-### Creation checklist
+### Creation
+
+[📖 Create and manage environments in the Power Platform admin center](https://learn.microsoft.com/en-us/power-platform/admin/create-environment#create-an-environment-in-the-power-platform-admin-center)
+
+From Power Platform admin center > Manage > Environments, press the New button in order to start the environment creation process.
+
+![image](https://github.com/user-attachments/assets/698076eb-40ac-440c-ae99-973b3a8027e1)
+
+##### Creation checklist
 
 - [ ] Check licences/capacity (pass) to assign to users/Dataverse environments.
 - [ ] Check capacity (storage) availability to create required environments.
 - [ ] Developer account correcly configured.
 - [ ] ?
-
-### Creation
-
-From Power Platform admin center > Manage > Environments, press the New button in order to start the environment creation process.
-
-![image](https://github.com/user-attachments/assets/698076eb-40ac-440c-ae99-973b3a8027e1)
 
 Set environment creation parameters as follows:
 
@@ -76,6 +82,8 @@ Set environment creation parameters as follows:
 * Deploy sample apps and data?: No
 
 ### Settings
+
+[📖 Manage feature settings](https://learn.microsoft.com/en-us/power-platform/admin/settings-features)
 
 Some environments settings can be found under Settings > Features
 
@@ -102,23 +110,22 @@ After specifying a user name or email it's required to add these minimum securit
 
 ## Tenant settings
 
-These settings are applied tenant-wide (to all environments).
+These settings are applied tenant-wide (all environments).
 
 ![image](https://github.com/user-attachments/assets/14f9d530-8c44-429e-ab4f-7cbc6e2bc4ec)
 
-Features to enable:
-* Production environment assignments
-Set to **Only specific admins**
-* Developer environment assignments
-Set to **Only specific admins**
-* Trial environment assignments
-Set to **Only specific admins**
-* Catalog assignments
-Set to **Only specific admins**
-* Add-on capacity assignments
-Set to **Only specific admins**
+[📖 Control who can create and manage environments in Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/control-environment-creation)
+
+Set the following settings as follow:
+* Production environment assignments: Only specific admins
+* Developer environment assignments: Only specific admins
+* Trial environment assignments: Only specific admins
+* Catalog assignments: Only specific admins
+* Add-on capacity assignments: Only specific admins
 
 ## Capacity and Licensing
+
+[📖 Licensing overview for Microsoft Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus)
 
 Capacity and Licensing refers to the resources that can be consumed from users within a Dataverse environment. These settings can be found under the Licensing menu > Capacity add-ons (Legacy).
 
@@ -130,3 +137,4 @@ From the **Add-ons** it's possible to manage the assignments for each environmen
 
 If a customer has bought **Power Apps per app plan** you'll find app passes to assign to the selected environment. Assign other resources as requested.
 
+# FAQ
