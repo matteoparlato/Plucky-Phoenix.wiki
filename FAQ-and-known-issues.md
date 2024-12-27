@@ -1,1 +1,0 @@
-* [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging#known-issues)
