@@ -2,7 +2,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 
 1. [Environments](https://github.com/matteoparlato/Plucky-Phoenix/wiki/1.-Environments)
 2. [Publishers & Solutions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/2.-Publishers-and-Solutions)
-3. Object naming convention
+3. [PowerFX naming conventions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/3.-PowerFX-naming-conventions)
 4. Code naming convention
 5. Organizing objects and code
 6. General coding guidelines
