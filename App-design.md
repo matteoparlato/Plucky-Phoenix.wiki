@@ -3,6 +3,8 @@
 We recommend that you use one control’s style as the basis for styling other controls. In general, use
 relative styling for the color, fill, x, y, width, and height properties.
 
+### Use Containers instead of Groups
+
 ### Galleries
 
 Use galleries for almost everything that’s repetitive and linear.
