@@ -1,22 +1,3 @@
-### Using groups for organization
-
-All controls on a screen should belong to a group, so that you can easily recognize their purpose, move
-them around a screen or between screens, or collapse them to simplify your view. Gallery, Form, and
-Canvas controls are already groups, but they can also, optionally, be part of another group to help
-improve organization.
-
-Optionally, you can use the experimental enhanced Group control, which allows for nesting of groups,
-group-level settings, keyboard navigation, and more.
-
-### Format text feature
-
-As the complexity of a formula increases, readability and maintainability are affected. It can be very
-difficult to read a large block of code that contains multiline functions. The **Format text** feature adds line
-breaks and indentation to make your formula easier to read. As for code comments, the extra white
-space is removed from the app package that’s downloaded to the client. Therefore, there’s no need to
-use the **Remove formatting** feature before you publish your app.
-
-
 ### Minimizing the number of controls that you create
 
 To minimize complexity, try to limit the number of controls in your apps. For example, instead of having
@@ -36,45 +17,12 @@ for app performance. Other makers prefer to put code in the OnVisible property, 
 find, and code reliably runs whenever the screen is visible.
 
 _Code encapsulation_
-Whenever possible, try not to distribute your code across screens, so that all the code resides on one
-screen. For example, one maker built a people browser app that shows the organizational hierarchy in a
-gallery. When a user clicks a name, the app goes to a new screen and shows the employee profile. In this
-case, the maker didn’t put the logic to load the profile in the gallery’s OnSelect property. Instead, the
-app just passes any variables that are needed on the next screen as context variables in the Navigate
-function. The **User Profile** screen does all the work to load the user profile.
 
-Here’s the Navigate function in the gallery’s OnSelect property for this example.
-
-
-Then, in the OnVisible property of the **User Profile** screen, call Office365Users.UserProfileV
-by using the user ID that was received from the previous screen. Subsequent code then uses the other
-context variables that were passed.
-
-**Note:** The previous example passes ThisItem values as context variables instead of having the next
-screen refer to the Selected property of the previous screen. This approach was used deliberately,
-because this app has multiple paths to the **User Profile** screen from other screens that include galleries.
-The screen is now encapsulated and can easily be reused in this app and other apps.
 
 _OnStart property_
-In general, try to limit the code that you put in the OnStart property, because it’s difficult to debug. To
-debug code there, you must save, close, and then reopen your PowerApps app in PowerApps Studio to
-make the code run again. You can’t create context variables in this property. Think of it as
-Application.OnStart, which runs only once before any screen is shown.
-
-Here are the recommended uses for OnStart:
-
-- **Screen routing** : Unlike the OnVisible property, you can use the Navigate function in the
-    OnStart property. Therefore, it can be a handy place to make routing decisions. For example,
-    you can evaluate a parameter named mode to determine which screen to show.
 - **Impersonation or debug privileges** : You can create code in the OnStart property to check
     whether the current user is on a list of email addresses and, if the user is on the list, turn on a
     debug mode that shows hidden screens and text input controls.
-
-
-```
-Note: You can also check Azure Active Directory (AAD) group membership to apply security
-settings to your apps.
-```
 - **Static global variables** : Use the OnStart property to create collections of error messages or set
     global style variables, such as control colors and border widths. For another approach, see the
     Creating a hidden configuration screen section later in this white paper.
@@ -84,9 +32,6 @@ settings to your apps.
     code to run only once, consider putting it in the OnStart property.
 - **Code that runs quickly:** For specific guidance about the OnStart property, see the Optimizing
     for performance section later in this white paper.
-
-For more information about the OnStart and OnVisible properties, watch the PowerApps OnStart
-and OnVisible Development Tricks video by Todd Baginski.
 
 _OnVisible property_
 The OnVisible property is the place to put code that must run every time a user goes to a screen. Be
