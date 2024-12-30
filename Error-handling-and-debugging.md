@@ -113,10 +113,10 @@ Set(
 
 ![image](https://github.com/user-attachments/assets/d4e27813-525e-41fd-8f75-4d471ab72645)
 
-# FAQ
-
-N/A
-
 # Known issues
 
 Monitor of published apps with PCF Controls might not work as expected. Use browser developer tools instead.
+
+# FAQ
+
+N/A
