@@ -24,3 +24,5 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 
 
 [📖 Dynamics 365 and Microsoft Power Platform - Release planner](https://releaseplans.microsoft.com/en-us/?app=Power+Apps)
+
+[📖 Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
