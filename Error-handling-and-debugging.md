@@ -1,3 +1,4 @@
+# Error handling and debugging WIP
 ## Live monitor
 
 The monitor in Power Apps is a powerful tool for debugging and optimizing applications. It allows you to observe in real-time all the actions performed by your app, including:
@@ -112,6 +113,10 @@ Set(
 
 ![image](https://github.com/user-attachments/assets/d4e27813-525e-41fd-8f75-4d471ab72645)
 
-## Known issues
+# FAQ
+
+N/A
+
+# Known issues
 
 Monitor of published apps with PCF Controls might not work as expected. Use browser developer tools instead.
