@@ -1,6 +1,6 @@
-# On-Premises Data Gateway
+# On-Premises Data Gateway WIP
 
-## How to Install and Configure On-Premises Data Gateway WIP
+## How to Install and Configure On-Premises Data Gateway
 
 This document provides step-by-step instructions for installing the On-Premises Data Gateway, configuring it for Power Platform, and enabling functionality for Power Apps and custom connectors.
 
