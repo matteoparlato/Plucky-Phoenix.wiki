@@ -3,14 +3,16 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 1. [Environments](https://github.com/matteoparlato/Plucky-Phoenix/wiki/1.-Environments)
 2. [Publishers & Solutions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/2.-Publishers-and-Solutions)
 3. [PowerFX naming conventions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/3.-PowerFX-naming-conventions)
-4. Code naming convention
-5. Organizing objects and code
-6. General coding guidelines
-7. Optimizing for performance
-8. App design
-9. Configuration values
-10. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Error-handling-and-debugging)
-11. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
+4. [PowerFX tips and tricks](https://github.com/matteoparlato/Plucky-Phoenix/wiki/4.-PowerFX-tips-and-tricks)
+5. [Optimizing for performance](https://github.com/matteoparlato/Plucky-Phoenix/wiki/5.-Optimizing-for-performance)
+6. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/6.-Error-handling-and-debugging)
+7. [App design](https://github.com/matteoparlato/Plucky-Phoenix/wiki/7.-App-design)
+8. Business Central API and Web Services
+9. Custom connectors and JSON (Untyped Objects)
+10. Dataverse Actions (Plug‐Ins)
+11. EOS Power Components Core
+12. [On‐Premises Data Gateway](https://github.com/matteoparlato/Plucky-Phoenix/wiki/On%E2%80%90Premises-Data-Gateway)
+13. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
 
 # Useful links
 
