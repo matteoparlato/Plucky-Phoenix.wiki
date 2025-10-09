@@ -73,3 +73,8 @@ This document provides step-by-step instructions for installing the On-Premises 
 
 - Always validate the configuration steps after each phase to avoid issues.
 - Ensure all security settings comply with organizational policies and best practices.
+
+# FAQ
+
+**Q: A user is not seeing the On-Premises Data Gateway when creating a new connection. What should I do?**  
+**A:** Remove the administrator role from the user, save the changes, then reassign the role. This can help refresh the user's permissions and resolve visibility issues.
