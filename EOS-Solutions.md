@@ -1,1 +1,1 @@
-WIP
+# PowerMES, PowerPMM and Power WMS installation guide
