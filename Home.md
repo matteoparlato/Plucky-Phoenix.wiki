@@ -9,7 +9,6 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 7. [App design](https://github.com/matteoparlato/Plucky-Phoenix/wiki/7.-App-design)
 8. [Business Central API and Web Services](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Business-Central-API-and-Web-Services)
 9. Custom connectors and JSON (Untyped Objects)
-10. Dataverse Actions (Plug‐Ins)
 11. EOS Power Components Core
 12. [On‐Premises Data Gateway](https://github.com/matteoparlato/Plucky-Phoenix/wiki/On%E2%80%90Premises-Data-Gateway)
 13. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
