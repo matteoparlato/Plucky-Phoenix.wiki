@@ -1,17 +1,4 @@
 # API Web Services and Power Platform 2025
-**Bolzano, 28 aprile 2025**  
-**Matteo Parlato, Labs**
-
----
-
-## Agenda
-- Web Services  
-- Power Platform  
-- Dataverse  
-- Power Apps  
-- Power Automate  
-
----
 
 ## Web Services
 Web services are typically created to interchange data between Business Central and external systems.  
