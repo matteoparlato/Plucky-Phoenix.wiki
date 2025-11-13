@@ -7,7 +7,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 5. [Optimizing for performance](https://github.com/matteoparlato/Plucky-Phoenix/wiki/5.-Optimizing-for-performance)
 6. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/6.-Error-handling-and-debugging)
 7. [App design](https://github.com/matteoparlato/Plucky-Phoenix/wiki/7.-App-design)
-8. Business Central API and Web Services
+8. [Business Central API and Web Services](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Business-Central-API-and-Web-Services)
 9. Custom connectors and JSON (Untyped Objects)
 10. Dataverse Actions (Plug‐Ins)
 11. EOS Power Components Core
@@ -17,6 +17,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 For EOS Solutions Power App solutions:
 
 * [MES, PMM and WMS installation guide](https://github.com/matteoparlato/Plucky-Phoenix/wiki/MES,-PMM-and-WMS-installation-guide)
+* PACL v2.0
 
 # Useful links
 
