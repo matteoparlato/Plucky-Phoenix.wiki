@@ -3,7 +3,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 1. [Environments](https://github.com/matteoparlato/Plucky-Phoenix/wiki/1.-Environments)
 2. [Publishers & Solutions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/2.-Publishers-and-Solutions)
 3. [PowerFX naming conventions](https://github.com/matteoparlato/Plucky-Phoenix/wiki/3.-PowerFX-naming-conventions)
-4. [PowerFX tips and tricks](https://github.com/matteoparlato/Plucky-Phoenix/wiki/4.-PowerFX-tips-and-tricks)
+4. [PowerFX reusable logic](https://github.com/matteoparlato/Plucky-Phoenix/wiki/4.-PowerFX-reusable-logic)
 5. [Optimizing for performance](https://github.com/matteoparlato/Plucky-Phoenix/wiki/5.-Optimizing-for-performance)
 6. [Error handling and debugging](https://github.com/matteoparlato/Plucky-Phoenix/wiki/6.-Error-handling-and-debugging)
 7. [App design](https://github.com/matteoparlato/Plucky-Phoenix/wiki/7.-App-design)
