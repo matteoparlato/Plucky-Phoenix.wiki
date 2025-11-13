@@ -14,6 +14,10 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 12. [On‐Premises Data Gateway](https://github.com/matteoparlato/Plucky-Phoenix/wiki/On%E2%80%90Premises-Data-Gateway)
 13. [Power Apps Preview Features](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
 
+For EOS Solutions Power App solutions:
+
+* [PowerMES, PowerPMM and Power WMS installation guides](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
+
 # Useful links
 
 [📖 Power Platform Developer Blog](https://devblogs.microsoft.com/powerplatform/)
