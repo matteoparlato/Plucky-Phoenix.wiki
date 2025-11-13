@@ -16,7 +16,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 
 For EOS Solutions Power App solutions:
 
-* [PowerMES, PowerPMM and Power WMS installation guides](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
+* [PowerMES, PowerPMM and Power WMS installation guide](https://github.com/matteoparlato/Plucky-Phoenix/wiki/Power-Apps-Preview-Features)
 
 # Useful links
 
