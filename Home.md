@@ -14,9 +14,9 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 
 For EOS Solutions Power App solutions:
 
-E.1 [E.1 MES, PMM and WMS installation guide](https://github.com/matteoparlato/Plucky-Phoenix/wiki/MES,-PMM-and-WMS-installation-guide)
-E.2 [E.2 PACL v2.0](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.2-PACL-v2.0)
-E.3 [E.3 EOS Power Components Core](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.1-EOS-Power-Components-Core)
+* E1. [MES, PMM and WMS installation guide](https://github.com/matteoparlato/Plucky-Phoenix/wiki/MES,-PMM-and-WMS-installation-guide)
+* E2. [PACL v2.0](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.2-PACL-v2.0)
+* E3. [EOS Power Components Core](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.1-EOS-Power-Components-Core)
 
 # Useful links
 
