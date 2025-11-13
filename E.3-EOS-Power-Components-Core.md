@@ -1,1 +1,1 @@
-EOS Power Components Core
+# EOS Power Components Core
