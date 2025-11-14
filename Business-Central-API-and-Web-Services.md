@@ -1,24 +1,10 @@
-# API Web Services and Power Platform 2025
+# Business Central API and Web Services
 
-## Web Services
+## Basics
 Web services are typically created to interchange data between Business Central and external systems.  
 
-**API – Application Programming Interface**:  
-A set of rules that allows programs to talk to each other. The developer creates the API on the server and allows the client to talk to it.  
+### Architecture of a RESTful API request
 
-**REST – Representational State Transfer**:  
-A software architecture style that guides the design and development of web services in a stateless way.  
-
----
-
-## RESTful Architecture
-**Client ⇄ Server (REST API Web Services) ⇄ DB**
-
-Request → Response  
-
----
-
-## Architecture of a RESTful API request
 Each request includes four essential parts:
 1. **HTTP method** – POST, GET, PATCH, DELETE (CRUD – create, read, update, delete).  
 2. **Endpoint** – the URL of the request.  
@@ -31,20 +17,14 @@ Each request includes four essential parts:
 - 400+ → client error  
 - 500+ → server error  
 
----
-
-## Web Services in Business Central
+### Web Services in Business Central
 - Used to interchange data between Business Central and external systems.  
 - Includes built-in APIs with minimal setup.  
 - You can create **custom APIs** using AL object types (API pages, queries, and codeunits).
 
----
-
-## Types of Web Services in Business Central
-- **OData** – the best way to REST  
+### Types of Web Services in Business Central
+- **OData**
 - **API**  
-
----
 
 ## OData
 An open protocol to allow creation and consumption of queryable, interoperable RESTful APIs.
@@ -55,8 +35,6 @@ An open protocol to allow creation and consumption of queryable, interoperable R
 - RPC-oriented applications via unbound actions  
 - URIs to identify resources  
 - EDM (Entity Data Model)
-
----
 
 ## CRUD Operations
 | Operation | AL Property | HTTP Method |
