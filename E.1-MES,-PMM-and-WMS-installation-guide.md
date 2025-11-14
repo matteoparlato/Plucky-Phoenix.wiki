@@ -1,27 +1,24 @@
+# MES, PMM and WMS installation guide
 
-## Power Apps Requirements
+## Requirements
+
+### Power Apps
 Microsoft Power Apps:
-- Microsoft Entra User (one for each warehouse employee in Business Central).  
-- Microsoft Power Apps and Microsoft Power Automate licenses (one for each warehouse employee in Business Central).  
-- Sufficient capacity to create at least **2 environments** (development, production).  
+- Microsoft Entra User (device or full licence required).  
+- Microsoft Power Apps (pass per app or Premium) and Microsoft Power Automate Free licenses.  
+- Sufficient capacity to create at least **3 environments** (DEV, TEST, PROD).  
 - Preexisting environments can be used if they are in **English language**.  
 
----
-
-## Business Central (SaaS) Requirements
-Microsoft Dynamics 365 Business Central (SaaS):  
-- Business Central version **23 or later**.  
+### Business Central (SaaS)
+Microsoft Dynamics 365 Business Central (SaaS): 
+- Business Central (only last 2 major supported).   
+- Microsoft Entra User (device or full licence required).  
 - **Microsoft Entra app registration** (read more about app registration for Dynamics 365 Business Central).  
-- User with:
-  - **Device Only User** license.  
-  - “Device” entry in Device list in Business Central.  
 - Read more about creating device-licensed users.  
 - Create a user for each warehouse employee in Business Central.  
 - The EOS app **“Power WMS”** must be installed and have an active subscription.  
 
----
-
-## Business Central (SaaS) Requirements – Users
+### Business Central (SaaS) Requirements – Users
 Assign the following permission sets to users who will run Power WMS.
 
 ---
@@ -45,14 +42,17 @@ Microsoft Dynamics 365 Business Central (OnPrem):
 ## Business Central (OnPrem) Requirements – Service
 *(Configuration of Business Central service parameters as required for OnPrem setups.)*
 
----
+<img width="1554" height="529" alt="image" src="https://github.com/user-attachments/assets/cf37c497-3e3e-468b-a275-b7e38bd70923" />
+
+<img width="1554" height="763" alt="image" src="https://github.com/user-attachments/assets/d80b2ee7-cd2e-409e-961d-fcd5bfe87c78" />
+
 
 ## Environment Creation
 Go to [https://admin.powerplatform.microsoft.com/environments/](https://admin.powerplatform.microsoft.com/environments/)  
 Click on **“New”** to create a new environment.  
 > The default environment must **not** be used.
 
----
+<img width="1584" height="768" alt="image" src="https://github.com/user-attachments/assets/b0d7fd06-5b1c-441f-9498-655742549630" />
 
 ### Environment Creation – Step 1
 Specify:
