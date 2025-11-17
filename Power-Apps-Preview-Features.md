@@ -39,9 +39,7 @@ Enables new analysis engine, with improved authoring performance.
 - Dependency: None
 - Impact on Codebase: High
 - Impact on Runtime: High
-- Usable in Production: ❌
-> [!CAUTION]
-> App checker doesn't detect all formula errors. Expect runtime errors when enabling this feature.
+- Usable in Production: ✅
 
 ### Expanded Media Support for SaveData on Power Apps Mobile Apps
 Enables expanded support for saving media files, attachments, and images from external data sources. This will improve media availability when offline but may increase SaveData execution time. This option only applies when running applications on the Power Apps mobile app.
@@ -65,10 +63,43 @@ Elevate your development process using comments. Simply start your comment with 
 - Impact on Runtime: None
 - Usable in Production: ✅
 
+### Explicit column selection for SharePoint online
+Reduces the size of SharePoint queries and improves performance.
+
+- Tested: ❌
+- Test Date: 18/12/2024
+- Test Runtime: 3.24121.10
+- Dependency: None
+- Impact on Codebase: None
+- Impact on Runtime: None
+- Usable in Production: ✅
+
 ### Enable Delegation for UpdateIf and RemoveIf
 Evaluate the UpdateIf and RemoveIf functions on the data source.
 
 - Tested: ❌
+- Test Date: 18/12/2024
+- Test Runtime: 3.24121.10
+- Dependency: None
+- Impact on Codebase: None
+- Impact on Runtime: None
+- Usable in Production: ✅
+
+### Enable defer loading unused screens with App.StartScreen
+By default, an app using App.StartScreen can reduce end user wait times to access an app by ensuring only the screen navigated to with App.StartScreen is loaded on launch. Turning off this setting will disable this behavior.
+
+- Tested: ✅
+- Test Date: 18/12/2024
+- Test Runtime: 3.24121.10
+- Dependency: None
+- Impact on Codebase: None
+- Impact on Runtime: None
+- Usable in Production: ✅
+
+### Enhanced component properties
+Fire custom events with behavior properties and create user defined data flow property with property parameters.
+
+- Tested: ✅
 - Test Date: 18/12/2024
 - Test Runtime: 3.24121.10
 - Dependency: None
@@ -89,30 +120,8 @@ Enable inserting the new data table control. This control provides the new field
 - Impact on Runtime: None
 - Usable in Production: ✅
 
-### Enable Ideas panel
-Displays the Ideas tab on the properties pane. This tab lets you use natural language to automatically generate Power Fx formulas. Initially it will support a limited number of regions and languages, but we are continually improving it to support more.
-
-- Tested: ✅
-- Test Date: 18/12/2024
-- Test Runtime: 3.24121.10
-- Dependency: None
-- Impact on Codebase: None
-- Impact on Runtime: None
-- Usable in Production: ✅
-
 ### Keep recently visited screens in memory
 Recently visited screens will be kept in memory to improve navigation performance.
-
-- Tested: ✅
-- Test Date: 18/12/2024
-- Test Runtime: 3.24121.10
-- Dependency: None
-- Impact on Codebase: None
-- Impact on Runtime: None
-- Usable in Production: ✅
-
-### Formula repair
-Allow Power Apps to suggest an applicable fix for your formulas.
 
 - Tested: ✅
 - Test Date: 18/12/2024
