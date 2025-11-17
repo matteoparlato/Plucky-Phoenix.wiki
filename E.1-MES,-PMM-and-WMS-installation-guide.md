@@ -36,8 +36,8 @@ Click on **“New”** to create a new environment.
 > [!WARNING]
 > The default environment must **not** be used.
 
-### Environment Creation
-- Name of the environment (e.g., **PROD** or **DEV**)  
+### Environment creation
+- Name of the environment as specified in the _Environments_ module  
 - Region of the environment  
 - Type **Dev/Sandbox/Production**  
 - Enable **Add a Dataverse data store?**  
@@ -48,7 +48,7 @@ Click on **“New”** to create a new environment.
 
 Click **Next** to continue setup.  
 
-## Environment Configuration
+## Environment configuration
 Open the newly created environment as soon as it reaches the **Ready** state.
 
 1. Click on **Settings**.
@@ -80,23 +80,22 @@ Import the solutions in the following order:
 > [!NOTE]
 > Permission propagation takes time. Log out and back in after changing permissions. Repeat for all users added to the environment.
 
-## App Sharing
+## App sharing
 1. From the **Resources** panel in environment settings, click **Power Apps**.  
 2. Select the app to share then click **Share**.  
 3. Use the search box to define users allowed to use the app.  
 4. Click **Share** to finalize.
 
-## Connector Configuration
+## Connector configuration
 Go to [https://make.powerapps.com/](https://make.powerapps.com/)  
 Open **Custom connectors** then edit **“Power WMS Connector”**.
 
-### Connector Configuration – General (OnPrem)
-#### OnPrem
-##### General
+### OnPrem
+#### General
 Set:
-- `Scheme`: HTTPS  
-- `Host`: address where Business Central web services are published  
-- `Base URL`: base endpoint for OData or API  
+- Scheme: HTTPS  
+- Host: address where Business Central web services are published  
+- Base URL: `/`  
 
 Edit **Host** and **Base URL** with the actual Business Central web service address.
 
