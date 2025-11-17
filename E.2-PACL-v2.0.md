@@ -1,3 +1,0 @@
-# PACL v2.0
-
-Coming soon...
