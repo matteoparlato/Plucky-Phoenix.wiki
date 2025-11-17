@@ -112,14 +112,14 @@ Edit **Host** and **Base URL** with the actual Business Central web service addr
 Replace `{tenantId}` and `{businessCentralEnvironmentName}` with actual values.
 
 #### Security
-- Authentication type: `OAuth 2.0`  
+- Authentication type: OAuth 2.0  
 - Identity Provider: Azure Active Directory  
 - Client ID: from app registration in Microsoft Entra  
 - Client secret: from app registration in Microsoft Entra  
 - Authorization URL: `https://login.microsoftonline.com`  
 - Tenant ID: appropriate tenant ID  
 - Resource URL: `https://api.businesscentral.dynamics.com/`  
-- Enable on-behalf-of login: false  
+- Enable on-behalf-of login: `false`  
 - Scope: `Financials.ReadWrite.All`
 
 Click the check mark to update connector changes.  
