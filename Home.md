@@ -15,7 +15,7 @@ This wiki is aimed at Microsoft PowerApps makers in the enterprise. It contains 
 For EOS Solutions Power App solutions:
 
 * E1. [MES, PMM and WMS installation guide](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.1-MES,-PMM-and-WMS-installation-guide)
-* E2. [EOS Power Components Core](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.3-EOS-Power-Components-Core)
+* E2. [EOS Power Components Core](https://github.com/matteoparlato/Plucky-Phoenix/wiki/E.2-EOS-Power-Components-Core)
 
 # Useful links
 
