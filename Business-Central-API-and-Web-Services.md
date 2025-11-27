@@ -170,8 +170,6 @@ begin
 end;
 ```
 
----
-
 ## Authentication
 ### HTTP Header
 `Authorization`
@@ -181,3 +179,44 @@ end;
 
 - **User impersonation** – interactive  
 - **Service-to-Service (S2S)** – non-interactive using client ID and secret
+
+## Batch requests
+
+```
+{
+    "requests": [
+        {
+            "method": "post",
+            "url": "telemetryEntries",
+            "headers": {
+                "Company": "7a2b5ab6-9fa5-ef11-8a6d-6045bdde5c59",
+                "Content-Type": "application/json",
+                "If-Match": "*"
+            },
+            "body": {
+                "hubName": "UMBERTO",
+                "deviceId": "test",
+                "enqueuedDateTime": "2024-01-18T16:09:02.02Z",
+                "importDateTime": "2024-01-18T16:10:00.657Z",
+                "payload": "eyJpdGVtTm8iOiIwMTAzMCIsIm91dHB1dFF0eSI6NCwic2NyYXBRdHkiOjAsInNjcmFwQ29kZSI6MCwicHJvZE9yZGVyTm8iOiIyNDEwMTEwMjMiLCJsaW5lTm8iOjEwMDAwLCJzdGFydGluZ0RhdGVUaW1lIjoiMjAyNC0xMS0wNlQxNToxMjoxMi4zODZaIiwiZW5kaW5nRGF0ZVRpbWUiOiIyMDI0LTExLTA2VDE1OjEyOjEyLjM4NloiLCJzdG9wQ29kZSI6IiIsInByb2dyYW0iOiIiLCJzZXJpYWxObyI6IiIsImxvdE5vIjoiIiwib3BlcmF0aW9uTm8iOiIxMCIsImJhZGdlTm8iOiIwMDEiLCJzdGFwbGluZ05vIjoiIiwicmVhc29uQ29kZSI6Ik9VVFEifQ=="
+            }
+        },
+        {
+            "method": "post",
+            "url": "telemetryEntries",
+            "headers": {
+                "Company": "7a2b5ab6-9fa5-ef11-8a6d-6045bdde5c59",
+                "Content-Type": "application/json",
+                "If-Match": "*"
+            },
+            "body": {
+                "hubName": "UMBERTO",
+                "deviceId": "test",
+                "enqueuedDateTime": "2024-01-18T16:09:02.02Z",
+                "importDateTime": "2024-01-18T16:10:00.657Z",
+                "payload": "eyJpdGVtTm8iOiIwMTAzMCIsIm91dHB1dFF0eSI6NCwic2NyYXBRdHkiOjAsInNjcmFwQ29kZSI6MCwicHJvZE9yZGVyTm8iOiIyNDEwMTEwMjMiLCJsaW5lTm8iOjEwMDAwLCJzdGFydGluZ0RhdGVUaW1lIjoiMjAyNC0xMS0wNlQxNToxMjoxMi4zODZaIiwiZW5kaW5nRGF0ZVRpbWUiOiIyMDI0LTExLTA2VDE1OjEyOjEyLjM4NloiLCJzdG9wQ29kZSI6IiIsInByb2dyYW0iOiIiLCJzZXJpYWxObyI6IiIsImxvdE5vIjoiIiwib3BlcmF0aW9uTm8iOiIxMCIsImJhZGdlTm8iOiIwMDEiLCJzdGFwbGluZ05vIjoiIiwicmVhc29uQ29kZSI6Ik9VVFEifQ=="
+            }
+        }
+    ]
+}
+```
