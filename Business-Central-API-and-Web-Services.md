@@ -170,6 +170,29 @@ begin
 end;
 ```
 
+###Api Debugger
+```json
+ {
+            "name": "powerapp",
+            "request": "attach",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "ITTEST",
+            "tenant":"79b88f94-eb5c-4b92-ba11-5d2f470927ef",
+            "serverInstance": "AdminPowerApp",
+            "authentication":"AAD",
+            "breakOnNext": "WebServiceClient",
+           "breakOnError": true,
+            "breakOnRecordWrite": false,
+            "enableSqlInformationDebugger": true,
+            "enableLongRunningSqlStatements": true,
+            "longRunningSqlStatementsThreshold": 500,
+            "numberOfSqlStatements": 10
+        }
+```
+Pay attention to the type of user connected through the debugger, which must be the same as the one that created the connection in Power App, in this case ‘AdminPowerApp’.
+
+
 ## Authentication
 ### HTTP Header
 `Authorization`
