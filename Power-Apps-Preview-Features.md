@@ -5,41 +5,44 @@
 ### Coauthoring
 Allows multiple users to edit the app simultaneously in the same session. Some editing features may be limited while this feature is active.
 
-- Tested: ❌
-- Test Date: 18/12/2024
-- Test Runtime: 3.24121.10
+- Tested: ✅
+- Test Date: 18/02/2026
+- Test Runtime: 3.26014.7
 - Dependency: None
 - Impact on Codebase: None
 - Impact on Runtime: None
 - Usable in Production: ❌
+> [!WARNING]
+> [Limitations of coauthoring](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/copresence-power-apps-studio#limitations-of-coauthoring)
 
 ### Modern Controls and Themes
 Give your app the latest controls and themes as they are released. When enabled, the modern controls will appear on the Modern tab of the Insert pane. Modern themes will appear on the new Themes pane, and classic themes will be removed from the toolbar.
 
 - Tested: ✅
-- Test Date: 18/12/2024
-- Test Runtime: 3.24121.10
+- Test Date: 18/02/2026
+- Test Runtime: 3.26014.7
 - Dependency: None
 - Impact on Codebase: None
 - Impact on Runtime: None
-- Usable in Production: ⚠️
+- Usable in Production: ❌
 > [!WARNING]
 > Currently not suppoted by Modern Control and Themes:
 > - Dark theme.
-> - SetFocus.
 > - OnSelect not available on all controls, such as TextInput.
 > - Slider OnChange behaviour is different from the classic counterpart.
 
-### New Analysis Engine
-Enables new analysis engine, with improved authoring performance.
+### New analysis engine and User defined functions
+Enables new analysis engine, with improved authoring performance and User defined functions feature.
 
 - Tested: ✅
-- Test Date: 18/12/2024
-- Test Runtime: 3.24121.10
+- Test Date: 18/02/2026
+- Test Runtime: 3.26014.7
 - Dependency: None
 - Impact on Codebase: High
 - Impact on Runtime: High
-- Usable in Production: ✅
+- Usable in Production: ⚠️
+> [!WARNING]
+> There are known issues with User defined functions.
 
 ### Expanded Media Support for SaveData on Power Apps Mobile Apps
 Enables expanded support for saving media files, attachments, and images from external data sources. This will improve media availability when offline but may increase SaveData execution time. This option only applies when running applications on the Power Apps mobile app.
@@ -100,12 +103,14 @@ By default, an app using App.StartScreen can reduce end user wait times to acces
 Fire custom events with behavior properties and create user defined data flow property with property parameters.
 
 - Tested: ✅
-- Test Date: 18/12/2024
-- Test Runtime: 3.24121.10
+- Test Date: 18/02/2026
+- Test Runtime: 3.26014.7
 - Dependency: None
-- Impact on Codebase: None
-- Impact on Runtime: None
-- Usable in Production: ✅
+- Impact on Codebase: High
+- Impact on Runtime: High
+- Usable in Production: ⚠️
+> [!WARNING]
+> There are known issues with function components (event/behavior).
 
 ## Preview
 
